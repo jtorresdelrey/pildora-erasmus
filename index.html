@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Píldora de Vídeo Erasmus: Convalidaciones</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .speech-bubble {
+            position: relative;
+            background: #f0f4f8;
+            border-radius: .4em;
+            padding: 1.5em;
+            color: #333;
+        }
+        .speech-bubble:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 15%;
+            width: 0;
+            height: 0;
+            border: 20px solid transparent;
+            border-top-color: #f0f4f8;
+            border-bottom: 0;
+            border-left: 0;
+            margin-left: -10px;
+            margin-bottom: -20px;
+        }
+        .slide {
+            display: none;
+        }
+        .slide.active {
+            display: block;
+            animation: fadeIn 0.5s;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .progress-bar-fill {
+            transition: width 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+    <div class="w-full max-w-4xl bg-white rounded-2xl shadow-lg overflow-hidden">
+        <div class="bg-slate-800 text-white p-4">
+            <h1 class="text-xl md:text-2xl font-bold text-center">Píldora Erasmus: Guía Rápida de Convalidaciones</h1>
+        </div>
+        
+        <!-- Contenedor del "vídeo" -->
+        <div id="video-container" class="p-6 md:p-8">
+            <!-- Slide 1: Introducción -->
+            <div id="slide-1" class="slide active">
+                <div class="flex flex-col md:flex-row items-center gap-6">
+                    <div class="w-32 h-32 md:w-48 md:h-48 rounded-full bg-blue-200 flex items-center justify-center overflow-hidden flex-shrink-0">
+                         <img src="https://placehold.co/200x200/a3e635/44403c?text=%F0%9F%A7%91%E2%80%8D%F0%9F%8F%AB" alt="Avatar del coordinador Erasmus" class="w-full h-full object-cover">
+                    </div>
+                    <div class="w-full">
+                        <div class="speech-bubble">
+                            <h2 class="font-bold text-lg mb-2">¡Hola! Soy tu coordinador Erasmus.</h2>
+                            <p>En esta guía rápida, te explicaré los principios básicos para que prepares tu acuerdo de estudios o <strong>Learning Agreement</strong>.</p>
+                            <p class="mt-2">¡El objetivo es que aproveches al máximo tu estancia sin sorpresas académicas a la vuelta! Vamos a ver cómo funciona el reconocimiento de asignaturas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2: El Objetivo Global -->
+            <div id="slide-2" class="slide">
+                <h3 class="text-xl font-bold text-center text-slate-700 mb-4">Principio n.º 1 (A): El objetivo global</h3>
+                <div class="bg-amber-100 border-l-4 border-amber-500 text-amber-800 p-4 rounded-lg mb-6">
+                    <p>Tu meta es completar los <strong>30 ECTS de tu cuatrimestre</strong>. Esto se consigue sumando los créditos que cursas en destino con los que haces online en la USAL.</p>
+                </div>
+                <div class="flex flex-col md:flex-row justify-around items-center text-center gap-2">
+                    <div class="p-4 bg-blue-50 rounded-lg">
+                        <div class="text-4xl font-bold text-blue-600">~21 ECTS</div>
+                        <p class="font-semibold mt-1">Cursados en destino</p>
+                    </div>
+                    <div class="text-3xl text-gray-500 font-light">+</div>
+                    <div class="p-4 bg-gray-200 rounded-lg">
+                        <div class="text-4xl font-bold text-gray-700">9 ECTS</div>
+                        <p class="font-semibold mt-1">Online en la USAL</p>
+                    </div>
+                    <div class="text-3xl text-gray-500 font-light hidden md:block">=</div>
+                     <div class="p-4 bg-green-50 rounded-lg mt-2 md:mt-0">
+                        <div class="text-4xl font-bold text-green-600">30 ECTS</div>
+                        <p class="font-semibold mt-1">Completados</p>
+                    </div>
+                </div>
+                <p class="text-sm text-center text-gray-500 mt-4">Las asignaturas online de la USAL no forman parte del acuerdo Erasmus.</p>
+            </div>
+            
+            <!-- Slide 3: La Regla de Oro -->
+            <div id="slide-3" class="slide">
+                <h3 class="text-xl font-bold text-center text-slate-700 mb-4">Principio n.º 1 (B): La regla de oro</h3>
+                 <p class="text-center text-gray-600 mb-6">El reconocimiento se basa en una regla simple:</p>
+                <div class="bg-sky-100 border-l-4 border-sky-500 text-sky-800 p-6 rounded-lg text-center">
+                    <p class="text-lg font-semibold">El número de créditos que curses en destino debe ser <strong>igual o mayor</strong> que el número de créditos que te reconozcamos en la USAL.</p>
+                </div>
+                <div class="mt-4 flex justify-around items-center text-center p-4 bg-gray-50 rounded-lg">
+                     <div>
+                        <p class="text-sm text-gray-600">Si cursas en destino</p>
+                        <p class="font-bold text-2xl text-blue-600">25 ECTS</p>
+                     </div>
+                     <div class="text-3xl text-gray-400">&rArr;</div>
+                     <div>
+                        <p class="text-sm text-gray-600">Se te reconocerán en la USAL</p>
+                        <p class="font-bold text-2xl text-green-600">&le; 25 ECTS</p>
+                     </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: Cómo buscar asignaturas -->
+            <div id="slide-4" class="slide">
+                <h3 class="text-xl font-bold text-center text-slate-700 mb-4">Principio n.º 2: Tú propones, nosotros validamos</h3>
+                 <p class="text-center text-gray-600 mb-6">Debes investigar en la web de tu universidad de destino. Busca secciones como <strong>"Incoming Students", "Exchange" o "Module Catalogue"</strong>.</p>
+                <div class="bg-gray-200 p-4 rounded-lg">
+                    <p class="font-semibold mb-2">¿Qué busco exactamente?</p>
+                    <p>No busques un título idéntico, céntrate en las <strong>competencias y los créditos</strong>.</p>
+                    <ul class="list-disc list-inside mt-2 space-y-1 text-sm">
+                        <li>Las competencias deben ser similares.</li>
+                        <li>Los créditos de la(s) asignatura(s) de destino deben ser <strong>iguales o superiores</strong> a los de la asignatura de la USAL que quieres reconocer.</li>
+                    </ul>
+                </div>
+                 <p class="text-sm text-center text-gray-500 mt-4">¡La flexibilidad es enorme! No importa si la asignatura de destino es de un curso diferente o si necesitas combinar varias.</p>
+            </div>
+
+            <!-- Slide 5: Flexibilidad y Ejemplos -->
+            <div id="slide-5" class="slide">
+                <h3 class="text-xl font-bold text-center text-slate-700 mb-4">Principio n.º 3: La flexibilidad es tu aliada</h3>
+                <div class="space-y-4">
+                     <div class="bg-sky-100 p-4 rounded-lg">
+                        <p class="font-semibold">Puedes combinar asignaturas:</p>
+                        <p class="text-sm">Dos asignaturas de <strong>4 ECTS</strong> en destino pueden servir para reconocer una de <strong>6 ECTS</strong> de la USAL. ¡Los 2 ECTS sobrantes no se pierden, se usan para reconocer <strong>créditos optativos de movilidad</strong>!</p>
+                    </div>
+                    <div class="bg-lime-100 p-4 rounded-lg">
+                        <p class="font-semibold">Los cuatrimestres no tienen por qué coincidir:</p>
+                        <p class="text-sm">Puedes cursar una asignatura en el segundo cuatrimestre en Sheffield para reconocer una del primer cuatrimestre de la USAL.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 6: Créditos Optativos -->
+            <div id="slide-6" class="slide">
+                 <h3 class="text-xl font-bold text-center text-slate-700 mb-4">Principio n.º 4: Los créditos optativos</h3>
+                 <p class="text-center text-gray-600 mb-6">Durante el Grado, debes completar un número determinado de créditos optativos. La estancia Erasmus es una oportunidad excelente para conseguirlos.</p>
+                 <div class="bg-fuchsia-100 border-l-4 border-fuchsia-500 text-fuchsia-800 p-4 rounded-lg">
+                    <p>No tienes que buscar las optativas específicas de la USAL. Simplemente acumulas créditos con asignaturas de tu interés en destino, y nosotros los reconocemos aquí.</p>
+                </div>
+                 <p class="text-sm text-center text-gray-500 mt-4">Esto te da libertad para explorar áreas académicas nuevas.</p>
+            </div>
+            
+            <!-- Slide 7: Ejemplo de créditos optativos -->
+            <div id="slide-7" class="slide">
+                <h3 class="text-xl font-bold text-center text-slate-700 mb-4">Ejemplo práctico de optatividad</h3>
+                <p class="text-center text-gray-600 mb-6">Los créditos que te "sobran" de las asignaturas obligatorias se convierten automáticamente en optativos.</p>
+                <div class="bg-sky-100 p-4 rounded-lg">
+                    <p class="font-semibold">Ejemplo:</p>
+                    <p class="text-sm">Una asignatura de <strong>10 ECTS</strong> en Dublín sirve para reconocer una obligatoria de <strong>6 ECTS</strong> en la USAL.</p>
+                    <div class="w-full bg-gray-200 rounded-full h-6 mt-2 flex">
+                        <div class="bg-blue-600 h-6 rounded-l-full text-white text-xs flex items-center justify-center" style="width: 60%">Obligatoria (6)</div>
+                        <div class="bg-green-600 h-6 rounded-r-full text-white text-xs flex items-center justify-center" style="width: 40%">Optativos (4)</div>
+                    </div>
+                    <p class="text-sm mt-2">Esos <strong>4 ECTS sobrantes</strong> se te reconocerán matriculando en la USAL un "paquete" de créditos optativos de movilidad.</p>
+                </div>
+            </div>
+
+            <!-- Slide 8: Matrícula y Resumen -->
+            <div id="slide-8" class="slide">
+                <h3 class="text-xl font-bold text-center text-slate-700 mb-4">Últimos pasos: Matrícula y Acuerdo Final</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-gray-200 p-4 rounded-lg">
+                        <h4 class="font-bold mb-2">1. Matrícula en la USAL</h4>
+                        <p class="text-sm">Una vez negociado el borrador de tu acuerdo conmigo, deberás matricularte en la USAL de las asignaturas que vayas a convalidar, marcando la casilla <strong>"en movilidad"</strong>.</p>
+                         <p class="text-sm font-semibold mt-2">¡Atención! Las asignaturas que curses online en la USAL se matriculan de forma normal, SIN marcar "en movilidad".</p>
+                    </div>
+                    <div class="bg-green-200 p-4 rounded-lg">
+                        <h4 class="font-bold mb-2">2. El OLA (Online Learning Agreement)</h4>
+                        <p class="text-sm">Es el documento final donde todo queda registrado. Lo firmaremos las tres partes: tú, yo y tu coordinador de destino. Una vez firmado, ¡es vinculante!</p>
+                    </div>
+                </div>
+                 <div class="mt-6 text-center">
+                    <p class="font-bold">¿Listo? Para más detalles, consulta la <strong>Guía Académica Erasmus</strong> completa.</p>
+                    <p class="mt-2">¡Mucho éxito en tu búsqueda!</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Controles y barra de progreso -->
+        <div class="bg-gray-200 p-4">
+            <div class="w-full bg-gray-300 rounded-full h-2.5 mb-4">
+                <div id="progress-bar" class="bg-blue-600 h-2.5 rounded-full progress-bar-fill" style="width: 0%"></div>
+            </div>
+            <div class="flex justify-between items-center">
+                <button id="prev-btn" class="bg-gray-300 hover:bg-gray-400 text-gray-800 font-bold py-2 px-4 rounded-lg disabled:opacity-50 disabled:cursor-not-allowed" disabled>Anterior</button>
+                <span id="slide-counter" class="text-sm font-semibold text-slate-600"></span>
+                <button id="next-btn" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg">Siguiente</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+        const progressBar = document.getElementById('progress-bar');
+        const slideCounter = document.getElementById('slide-counter');
+
+        let currentSlide = 0;
+        const totalSlides = slides.length;
+
+        function updateSlide() {
+            slides.forEach((slide, index) => {
+                slide.classList.toggle('active', index === currentSlide);
+            });
+            
+            prevBtn.disabled = currentSlide === 0;
+            nextBtn.disabled = currentSlide === totalSlides - 1;
+            
+            if (currentSlide === totalSlides - 1) {
+                nextBtn.textContent = "Finalizar";
+            } else {
+                 nextBtn.textContent = "Siguiente";
+            }
+
+            const progressPercentage = ((currentSlide + 1) / totalSlides) * 100;
+            progressBar.style.width = `${progressPercentage}%`;
+            
+            slideCounter.textContent = `Diapositiva ${currentSlide + 1} de ${totalSlides}`;
+        }
+
+        nextBtn.addEventListener('click', () => {
+            if (currentSlide < totalSlides - 1) {
+                currentSlide++;
+                updateSlide();
+            }
+        });
+
+        prevBtn.addEventListener('click', () => {
+            if (currentSlide > 0) {
+                currentSlide--;
+                updateSlide();
+            }
+        });
+
+        // Initialize
+        updateSlide();
+    </script>
+</body>
+</html>
