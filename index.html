@@ -223,10 +223,9 @@
             });
             
             prevBtn.disabled = currentSlide === 0;
-            nextBtn.disabled = currentSlide === totalSlides - 1;
             
             if (currentSlide === totalSlides - 1) {
-                nextBtn.textContent = "Finalizar";
+                nextBtn.textContent = "Volver al inicio";
             } else {
                  nextBtn.textContent = "Siguiente";
             }
@@ -240,8 +239,10 @@
         nextBtn.addEventListener('click', () => {
             if (currentSlide < totalSlides - 1) {
                 currentSlide++;
-                updateSlide();
+            } else {
+                currentSlide = 0;
             }
+            updateSlide();
         });
 
         prevBtn.addEventListener('click', () => {
